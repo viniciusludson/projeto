@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-image: linear-gradient(#ff8a00,#e52e71);
+  color: rgb(255, 255, 255);
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+nav div {
+  display: flex;
+  gap: 10px;
+}
+#nav-link{
+  font-weight: bold;
+}
+
+button {
+  padding: 10px 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+#main-form{
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
