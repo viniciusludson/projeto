@@ -1,23 +1,24 @@
 import { Link } from "react-router-dom";
-
+import "../index.css";
 export default function Home() {
   return (
-    <div style={{ padding: "20px" }}>
-      <h1>Bem-vindo ao FastOrder</h1>
+    <div className="flex flex-col items-center justify-center text-center mt-20 px-4">
 
-      <img
-        src="https://via.placeholder.com/600x200"
-        alt="banner"
-      />
+      <h1 className="text-4xl font-bold text-gray-800 mb-4">
+        Fast<span className="text-amber-400">Order</span>
+      </h1>
 
-      <p>
-        O FastOrder é um sistema de cardápio digital que ajuda pequenos
-        empreendimentos a organizarem seus pedidos e melhorarem o atendimento.
+      <p className="text-lg text-gray-600 max-w-xl mb-6">
+        Sistema de cardápio digital para pequenos empreendimentos gastronômicos,
+        facilitando pedidos, organização e atendimento ao cliente.
       </p>
 
-      <Link to="/pagina2">
-        <button>Explorar Página2</button>
+      <Link to="/cardapio">
+        <button className="bg-amber-400 text-white px-6 py-3 rounded-lg font-semibold hover:bg-amber-500 transition">
+          Ver Cardápio
+        </button>
       </Link>
+
     </div>
   );
 }

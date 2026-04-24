@@ -1,8 +1,8 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Navbar from "./components/Navbar";
-import Home from "./pages/Home";
-import Pagina2 from "./pages/Pagina2";
+import Cardápio from "./pages/Cardápio";
 import Contato from "./pages/Contato";
+import Home from "./pages/Home";
 
 function App() {
   return (
@@ -10,7 +10,7 @@ function App() {
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/pagina2" element={<Pagina2 />} />
+        <Route path="/cardapio" element={<Cardápio />} />
         <Route path="/contato" element={<Contato />} />
       </Routes>
     </BrowserRouter>
